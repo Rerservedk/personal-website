@@ -7,31 +7,71 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <nav class="nav">
+    <span class="logo">WSJ<span>.dev</span></span>
+    <div class="links">
+      <a href="#about">关于</a>
+      <a href="#skills">技能</a>
+      <a href="#works">项目</a>
+      <a href="#contact">联系</a>
+    </div>
+  </nav>
+
   <header class="hero">
+    <div class="avatar">王</div>
     <p class="tagline">用代码记录生活</p>
     <h1>你好，我是王仕杰</h1>
-    <p class="intro">计算机科学与技术专业学生，热爱 Web 开发与开源实践。</p>
-    <a class="btn" href="#contact">联系我</a>
+    <p class="intro">计算机科学与技术专业学生，专注 Web 前端与工程化实践，喜欢把想法变成可以运行的页面。</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#works">查看项目</a>
+      <a class="btn ghost" href="#contact">联系我</a>
+    </div>
   </header>
 
   <main>
-    <section class="card">
-      <h2>技能</h2>
-      <ul>
-        <li>HTML / CSS / JavaScript</li>
-        <li>Git 版本管理与团队协作</li>
-        <li>Python 基础与数据处理</li>
-      </ul>
-    </section>
-    <section class="card">
-      <h2>项目经历</h2>
-      <p>坦克大战网页小游戏、个人主页静态站点。</p>
+    <section id="about" class="section reveal">
+      <h2><span>01</span> 关于我</h2>
+      <p>我是一名热爱动手实践的学生，习惯用 Git 管理每一次迭代，也喜欢借助 AI 工具提升开发效率。课余时间会写一些小游戏和工具页面，享受从需求到上线的完整过程。</p>
     </section>
 
+    <section id="skills" class="section reveal">
+      <h2><span>02</span> 技能栈</h2>
+      <div class="chips">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Git</span>
+        <span>Python</span>
+        <span>AI 辅助开发</span>
+      </div>
+    </section>
+
+    <section id="works" class="section reveal">
+      <h2><span>03</span> 项目经历</h2>
+      <div class="works">
+        <article class="work-card">
+          <h3>坦克大战</h3>
+          <p>基于 Canvas 的经典街机复刻，包含关卡、道具与敌军 AI。</p>
+          <em>HTML5 / Canvas</em>
+        </article>
+        <article class="work-card">
+          <h3>Git 实验项目</h3>
+          <p>从需求到部署，完整实践分支管理与冲突解决流程。</p>
+          <em>Git / 工程实践</em>
+        </article>
+        <article class="work-card">
+          <h3>个人主页</h3>
+          <p>使用 AI IDE 多轮迭代完成的响应式个人站点。</p>
+          <em>HTML / CSS / JS</em>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <footer id="contact">
-    邮箱：wangshijie@example.com
+  <footer id="contact" class="footer">
+    <p>想一起做点有趣的东西？</p>
+    <a href="mailto:wangshijie@example.com">wangshijie@example.com</a>
+    <small>© <span id="year">2026</span> 王仕杰 · 用代码记录生活</small>
   </footer>
 
   <script src="script.js"></script>
