@@ -43,7 +43,7 @@ python -m http.server 8080
 1. 将代码推送到服务器上的 Git 仓库：
 
 ```bash
-git remote add deploy myserver:/home/ubuntu/repos/mywebsite.git
+git remote add deploy ubuntu@162.14.97.59:/home/ubuntu/repos/mywebsite.git
 git push deploy main
 ```
 
@@ -80,7 +80,7 @@ sudo systemctl reload nginx
 ## 页面板块
 
 - 关于我：个人简介与学习方向
-- 技能栈：HTML、CSS、JavaScript、Git、Python、AI 辅助开发
+- 技能栈：HTML5、CSS3、JavaScript、Git、Nginx、Linux、Python、AI 辅助开发
 - 项目经历：坦克大战、Git 实验项目、个人主页
 - 最新动态：网站更新与部署记录
 - 联系方式：邮箱与部署地址
